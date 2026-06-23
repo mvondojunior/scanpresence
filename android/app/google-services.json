@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "851119467677",
+    "project_id": "realscanpresence",
+    "storage_bucket": "realscanpresence.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:851119467677:android:ac4de91b5ba4e3fa993874",
+        "android_client_info": {
+          "package_name": "com.example.qr_code_app_soutenance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpQdL5wXM5k7NvXI02t92zlX0l_4FY068"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
